@@ -14,7 +14,7 @@ function App() {
     { label: "Discografia", href: "" },
     { label: "Recordes", href: "" }
   ]}
-  buttonText="Seja membro"/>
+  btntext="Seja membro"/>
     )
   
 }
